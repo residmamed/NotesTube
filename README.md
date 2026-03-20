@@ -1,1 +1,59 @@
-<h1 align="center">\n  <img src="assets/icon48.png" alt="NotesTube Logo" width="48" height="48" style="vertical-align: middle; margin-right: 8px;">\n  NotesTube\n</h1>\n\n**NotesTube** is an elegant, open-source Google Chrome extension that lets you capture timestamped notes directly while watching YouTube videos! \n\nThe extension automatically detects the active video, syncs with the current playback time, and saves your notes in a visual, easy-to-read collection grid. It is perfect for students, researchers, developers, or anyone trying to squeeze maximum value out of video content.\n\n## 🌟 Features\n- **One-Click Note Taking**: Add contextual notes instantly right as the video plays.\n- **Timestamp Integration**: Every note captures the exact playback second.\n- **Visual Collections**: Look back at your notes grouped natively by the YouTube video thumbnail.\n- **Quick Seek Integration**: Click any note to instantly jump back to exactly that moment in the video!\n- **Privacy First**: Everything is saved locally on your browser. No accounts or trackers required.\n\n## 🚀 Installation (Developer Mode)\n\n1. Clone this repository or download the ZIP.\n2. Open Google Chrome and go to `chrome://extensions/`.\n3. Enable **Developer mode** in the top right corner.\n4. Click **Load unpacked** and select the `/extension` directory you downloaded.\n5. Open a YouTube video and click the NotesTube icon in your browser toolbar to start!\n\n## 🛠️ Built With\n\nBuilt natively with no heavy frameworks:\n- Vanilla HTML, CSS, and JavaScript\n- Chrome Extensions API (Manifest V3)\n\n## 📝 License\n\nDistributed under the MIT License. You are free to modify and use it as you wish!\n
+<h1 align="center">
+  <img src="assets/icon48.png" alt="NotesTube Logo" width="48" height="48" style="vertical-align: middle; margin-right: 8px;">
+  NotesTube
+</h1>
+
+<p align="center">
+  Take timestamped notes directly while watching YouTube videos.
+</p>
+
+---
+
+## 🚀 Overview
+
+**NotesTube** is a clean, open-source Chrome extension that helps you capture notes in real-time while watching YouTube.
+
+It automatically syncs with the current video time and organizes your notes into a simple, visual collection — making it perfect for students, developers, and anyone learning from video content.
+
+---
+
+## 🌟 Features
+
+- **One-Click Note Taking**  
+  Add notes instantly while the video plays.
+
+- **Timestamp Integration**  
+  Every note is linked to the exact playback moment.
+
+- **Visual Collections**  
+  Notes are grouped by video with thumbnails.
+
+- **Quick Seek**  
+  Click any note to jump back to that moment.
+
+- **Privacy First**  
+  All data is stored locally — no accounts, no tracking.
+
+---
+
+## 🚀 Installation (Developer Mode)
+
+1. Clone this repository or download the ZIP  
+2. Open Chrome and go to: `chrome://extensions/`  
+3. Enable **Developer mode** (top right)  
+4. Click **Load unpacked**  
+5. Select the `/extension` folder  
+6. Open YouTube and click the NotesTube icon 🎉  
+
+---
+
+## 🛠️ Built With
+
+- Vanilla HTML, CSS, JavaScript  
+- Chrome Extensions API (Manifest V3)  
+
+---
+
+## 📝 License
+
+MIT License — free to use, modify, and distribute.

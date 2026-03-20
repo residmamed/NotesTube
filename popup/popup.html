@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NotesTube</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="popup.css" rel="stylesheet">
+</head>
+
+<body>
+    <div class="app-container">
+        <header class="glass-header">
+            <div class="header-content">
+                <img src="../assets/icon128.png" alt="NotesTube Logo" style="width: 52px; height: 52px; object-fit: contain; filter: drop-shadow(0 4px 6px rgba(0,0,0,0.1));">
+                <h1 style="font-size: 1.5rem; margin-left: 4px;">NotesTube</h1>
+            </div>
+            <p class="subtitle">Capture moments instantly</p>
+        </header>
+
+        <main class="content-scroll">
+            <section id="active-video-section" class="active-video card hidden">
+                <div class="video-info">
+                    <div class="video-details">
+                        <span class="pulse-indicator"></span>
+                        <p id="video-title" class="truncate">Detecting video...</p>
+                    </div>
+                </div>
+                <div class="input-group">
+                    <textarea id="note-input" placeholder="Type a note about this moment..." rows="2"></textarea>
+                    <div class="input-actions">
+                        <span id="current-time-badge" class="time-badge">00:00</span>
+                        <button id="save-note-btn" class="primary-btn">
+                            Save Note
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <line x1="12" y1="5" x2="12" y2="19"></line>
+                                <line x1="5" y1="12" x2="19" y2="12"></line>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+            </section>
+
+            <section class="notes-collection">
+                <div class="section-header"
+                    style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 16px;">
+                    <h2 class="section-title" style="margin-bottom: 0;">Your Collections</h2>
+                    <button id="back-btn" class="hidden"
+                        style="background: none; border: none; color: var(--accent-color); font-weight: 600; cursor: pointer; font-size: 0.85rem; display: flex; align-items: center; gap: 4px;">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="19" y1="12" x2="5" y2="12"></line>
+                            <polyline points="12 19 5 12 12 5"></polyline>
+                        </svg>
+                        Back
+                    </button>
+                </div>
+                <div id="collections-grid" class="collections-grid"></div>
+                <div id="notes-list" class="notes-list hidden">
+                    <!-- Notes empty state -->
+                    <div class="empty-state">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="var(--subtle-text)"
+                            stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                            <polyline points="14 2 14 8 20 8"></polyline>
+                            <line x1="16" y1="13" x2="8" y2="13"></line>
+                            <line x1="16" y1="17" x2="8" y2="17"></line>
+                            <polyline points="10 9 9 9 8 9"></polyline>
+                        </svg>
+                        <p>No notes yet. Open a YouTube video to start taking notes!</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+    <script src="popup.js"></script>
+</body>
+
+</html>
